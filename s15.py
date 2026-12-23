@@ -1,1 +1,0 @@
-print("firts time git")
